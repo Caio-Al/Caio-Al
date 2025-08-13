@@ -75,13 +75,13 @@ Experiência prática: **Java (JSP/Servlets)**, **MySQL (Docker)**, **JavaScript
 
 ---
 
-## 🏆 Troféus
+<!-- ## 🏆 Troféus
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Caio-Al&theme=tokyonight&no-frame=true&no-bg=true&column=6" />
 </p>
 
 ---
-
+-->
 ## 📈 Atividade
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Caio-Al&theme=tokyo-night&area=true" />
