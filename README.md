@@ -20,7 +20,7 @@
 ---
 
 ## 🧑‍💻 Sobre
-Estudante de **Análise e Desenvolvimento de Sistemas (IF Baiano)**.  
+Formado em **Análise e Desenvolvimento de Sistemas (IF Baiano)**.  
 Experiência prática: **Java (JSP/Servlets)**, **MySQL (Docker)**, **JavaScript**, **Bootstrap**, **Git/GitHub**.
 
 ---
