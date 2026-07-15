@@ -2,7 +2,7 @@
 <h1 align="center">Olá! Eu sou o Caio Alves 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+(Java%2FJS);ADS+no+IF+Baiano;Back-end+em+Java%2C+Front-end+com+JS+%2B+Bootstrap;Sempre+aprendendo+e+construindo+projetos+reais" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+(Python%2FJava%2FJS);ADS+no+IF+Baiano;Back-end+em+Python+e+Java%2C+Front-end+com+JS+%2B+Bootstrap;Sempre+aprendendo+e+construindo+projetos+reais" />
 </p>
 
 <p align="center">
@@ -20,16 +20,16 @@
 ---
 
 ## 🧑‍💻 Sobre
-Formado em **Análise e Desenvolvimento de Sistemas (IF Baiano)**.  
-Experiência prática: **Java (JSP/Servlets)**, **MySQL (Docker)**, **JavaScript**, **Bootstrap**, **Git/GitHub**.
+Formado em **Análise e Desenvolvimento de Sistemas (IF Baiano)**.
+Experiência prática: **Java**, **Python**, **MySQL (Docker)**, **JavaScript**, **Bootstrap**, **Git/GitHub**.
 
 ---
 
 ## 🛠️ Stack
 <div align="center">
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JSP](https://img.shields.io/badge/JSP%2FServlets-35495E?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -47,51 +47,28 @@ Experiência prática: **Java (JSP/Servlets)**, **MySQL (Docker)**, **JavaScript
 ## 📂 Projetos em Destaque
 
 ### 📌 Estágio Inclusivo — **Full Stack (Equipe)**
-- **Stack:** Java (**JSP/Servlets**), **JavaScript (ES6)**, **Bootstrap**, **MySQL em Docker**, **Git/GitHub**.  
-- **Back-end:** modelagem do domínio, CRUDs, camada DAO/Repository, autenticação/sessão.  
-- **Front-end:** JSPs dinâmicas + JS, componentes com Bootstrap e validações.  
-- **Banco:** scripts e containerização com Docker para MySQL.  
+- **Stack:** **Java**, **JavaScript (ES6)**, **Bootstrap**, **MySQL em Docker**, **Git/GitHub**.
+- **Back-end:** modelagem do domínio, CRUDs, camada DAO/Repository, autenticação/sessão.
+- **Front-end:** páginas dinâmicas + JS, componentes com Bootstrap e validações.
+- **Banco:** scripts e containerização com Docker para MySQL.
 
 ---
 
-### 📌 E-commerce de Livros — **Back-End**
-- **Stack:** **MySQL/SQL**.  
-- **Escopo:** regra de negócio de carrinho/pedido, modelagem relacional, procedures e consultas.
+### 📌 Aparelho de Fenotipagem de Sementes (TCC) — **Python / Visão Computacional**
+- **Stack:** **Python**, **OpenCV**, **Raspberry Pi 4**.
+- **Escopo:** construção da ferramenta de dados do sistema, realizando análise de imagens de sementes para fenotipagem.
 
 ---
 
-### 📌 Comprar Coisas — **Front-End (Equipe)**
-- **Stack:** **JavaScript**, **HTML5**, **CSS3** + layout responsivo.  
-- **Escopo:** interface de usuário e componentes visuais do e-commerce.
+### 📌 Gerencie Coisas — **ERP**
+- **Escopo:** definição da arquitetura e construção de design tokens para um sistema voltado ao gerenciamento de caixa financeiro.
 
 ---
 
-## 📊 Métricas
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Caio-Al&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caio-Al&layout=compact&theme=tokyonight" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Caio-Al&theme=tokyonight" />
-</div>
-
----
-
-<!-- ## 🏆 Troféus
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Caio-Al&theme=tokyonight&no-frame=true&no-bg=true&column=6" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F3864,100:0077B5&height=4&width=800" />
 </p>
-
----
--->
-## 📈 Atividade
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Caio-Al&theme=tokyo-night&area=true" />
-</p>
-
-<!-- Para usar o "snake", ative a action do Platane/snk no seu repositório e mantenha a linha abaixo -->
-<!-- <p align="center"><img src="https://raw.githubusercontent.com/Caio-Al/Caio-Al/output/snake.svg" alt="snake"/></p> -->
-
----
 
 ## 📫 Contato
-**LinkedIn:** <a href="https://www.linkedin.com/in/caio-alves-062b08200/">/in/caio-alves-062b08200/</a>  
+**LinkedIn:** <a href="https://www.linkedin.com/in/caio-alves-062b08200/">/in/caio-alves-062b08200/</a>
 **E-mail:** caionascimento60@gmail.com
