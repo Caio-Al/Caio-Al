@@ -2,7 +2,7 @@
 <h1 align="center">Olá! Eu sou o Caio Alves 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+(Python%2FJava%2FJS);ADS+no+IF+Baiano;Back-end+em+Python+e+Java%2C+Front-end+com+JS+%2B+Bootstrap;Sempre+aprendendo+e+construindo+projetos+reais" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack+(Python%2FJava%2FJS);BacBBBBack-end+em+Python+e+Java%2C+Front-end+com+JS+%2B+Bootstrap;Sempre+aprendendo+e+construindo+projetos+reais" />
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@ Experiência prática: **Java**, **Python**, **MySQL (Docker)**, **JavaScript**,
 
 ## 📂 Projetos em Destaque
 
-### 📌 Estágio Inclusivo — **Full Stack (Equipe)**
+### 📌 Estágio Inclusivo **Full Stack (Equipe)**
 - **Stack:** **Java**, **JavaScript (ES6)**, **Bootstrap**, **MySQL em Docker**, **Git/GitHub**.
 - **Back-end:** modelagem do domínio, CRUDs, camada DAO/Repository, autenticação/sessão.
 - **Front-end:** páginas dinâmicas + JS, componentes com Bootstrap e validações.
@@ -54,13 +54,13 @@ Experiência prática: **Java**, **Python**, **MySQL (Docker)**, **JavaScript**,
 
 ---
 
-### 📌 Aparelho de Fenotipagem de Sementes (TCC) — **Python / Visão Computacional**
+### 📌 Aparelho de Fenotipagem de Sementes (TCC) **Python / Visão Computacional**
 - **Stack:** **Python**, **OpenCV**, **Raspberry Pi 4**.
 - **Escopo:** construção da ferramenta de dados do sistema, realizando análise de imagens de sementes para fenotipagem.
 
 ---
 
-### 📌 Gerencie Coisas — **ERP**
+### 📌 Gerencie Coisas **ERP**
 - **Escopo:** definição da arquitetura e construção de design tokens para um sistema voltado ao gerenciamento de caixa financeiro.
 
 ---
